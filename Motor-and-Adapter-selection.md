@@ -1,1 +1,26 @@
-## X-axis motor calculations
+# 1.MOTOR SIZING CALCULATIONS
+## X-AXIS MOTOR CALCULATIONS
+
+Mass of the base plate =   = 
+
+Mass of the side plates =    = 
+
+Mass of the threaded rod =   =  
+
+Mass of the plain rod =      = 
+
+Mass of motor base plate =    = 
+
+Mass of the spring holder =    = 
+
+Mass of the pen holder = 
+
+Total weight=       =
+
+Coefficient of friction between the nut and the lead screw =
+
+The net horizontal force=       = BACK DRIVING TORQUE REQUIRED = 
+
+TOTAL TORQUE(INCLUDING F.O.S=1.5) =   =
+
+THEREFORE:-THE MOTOR SELECTED IS 
